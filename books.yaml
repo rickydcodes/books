@@ -1,0 +1,37 @@
+# Ricky's books — the one file you edit by hand.
+# On every push, CI validates this file and publishes books.json.
+#
+# Fields
+#   title     required
+#   authors   required, list
+#   status    required: read | reading | want
+#   isbn      quote it! "9781449373320" (ISBN-10 or ISBN-13, dashes OK). Used for cover images.
+#   started   optional, YYYY-MM-DD
+#   finished  optional, YYYY-MM-DD (only when status is read)
+#   rating    optional, 1-5 (only when status is read)
+#   tags      optional, list
+#   note      optional; use | for multiple lines
+
+- title: Designing Data-Intensive Applications
+  authors: [Martin Kleppmann]
+  isbn: "9781449373320"
+  status: read
+  started: 2026-03-02
+  finished: 2026-05-18
+  rating: 5
+  tags: [systems, databases]
+  note: |
+    Example entry. Replace with your own books.
+
+- title: The Pragmatic Programmer
+  authors: [David Thomas, Andrew Hunt]
+  isbn: "9780135957059"
+  status: reading
+  started: 2026-11-20
+  tags: [craft]
+
+- title: Structure and Interpretation of Computer Programs
+  authors: [Harold Abelson, Gerald Jay Sussman]
+  isbn: "9780262510875"
+  status: want
+  tags: [fundamentals]
